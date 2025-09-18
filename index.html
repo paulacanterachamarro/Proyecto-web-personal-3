@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portada — Paula Cantera Chamarro</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-home">
+    <header class="site-header">
+        <nav class="nav container">
+            <a class="brand" href="index.html">Paula Cantera Chamarro</a>
+            <ul class="nav-list">
+                <li><a href="index.html" class="active">Portada</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero container">
+            <h1>¡Hola! Soy Paula</h1>
+            <p>Estudiante apasionada por la tecnología y el desarrollo web</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>Bienvenido a mi web personal</h2>
+            <p>Este es un espacio donde muestro quién soy, mis proyectos y cómo puedes ponerte en contacto conmigo.</p>
+        </section>
+
+        <section class="highlights">
+            <article>
+                <h3>Sobre mí</h3>
+                <p>Soy estudiante del Grado en Inteligencia de los Negocios con interés en diseño web y programación front-end.</p>
+            </article>
+            <article>
+                <h3>Proyectos</h3>
+                <p>He realizado proyectos académicos y personales utilizando HTML y CSS.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Encuéntrame en:
+                <a href="https://www.linkedin.com/in/paula-cantera-chamarro-33854a337" target="_blank">LinkedIn</a>
+            </p>
+            <p>© <span id="year"></span> Paula Cantera Chamarro. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

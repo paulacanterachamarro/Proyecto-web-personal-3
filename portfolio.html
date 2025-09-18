@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portafolio — Paula Cantera Chamarro</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-portfolio">
+    <header class="site-header">
+        <nav class="nav container">
+            <a class="brand" href="index.html">Paula Cantera Chamarro</a>
+            <ul class="nav-list">
+                <li><a href="index.html">Portada</a></li>
+                <li><a href="about.html">Acerca de</a></li>
+                <li><a href="portfolio.html" class="active">Portafolio</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero container">
+            <h1>Portafolio</h1>
+            <p>Algunos de mis proyectos</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="grid-projects">
+            <article class="card">
+                <h3>Proyecto Web Personal</h3>
+                <p>Una web estática construida únicamente con HTML y CSS.</p>
+            </article>
+            <article class="card">
+                <h3>Proyecto académico</h3>
+                <p>Trabajo en equipo donde diseñamos una plataforma de comercio electrónico básica.</p>
+            </article>
+            <article class="card">
+                <h3>Otros proyectos</h3>
+                <p>Prácticas con GitHub y creación de pequeñas páginas web.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Encuéntrame en:
+                <a href="https://www.linkedin.com/in/paula-cantera-chamarro-33854a337" target="_blank">LinkedIn</a> ·
+            </p>
+            <p>© <span id="year-portfolio"></span> Paula Cantera Chamarro. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year-portfolio').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+/* Fuente de Google (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Reset básico */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffe6e6; /* fondo suave rosado */
+    color: #2b2d42; /* gris oscuro para texto */
+}
+
+/* Contenedor */
+.container { width: 90%; max-width: 1000px; margin: 0 auto; }
+
+/* ---------------- NAV ---------------- */
+.site-header {
+    background: #ff6b6b; /* coral */
+}
+.nav {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:1rem 0;
+}
+.brand {
+    font-weight:700; text-decoration:none; font-size:1.2rem;
+    color:#fff;
+}
+.nav-list { list-style:none; display:flex; gap:1rem; }
+.nav-list a {
+    text-decoration:none;
+    padding:.4rem .8rem;
+    border-radius:6px;
+    color:#fff;
+    transition: background 0.3s;
+}
+.nav-list a:hover,
+.nav-list a.active {
+    background: #ff8787; /* coral más claro */
+    color:white;
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+    padding:5rem 2rem;
+    text-align:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.hero::before {
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(43,45,66,0.6), rgba(43,45,66,0.6));
+}
+.hero > * { position: relative; z-index: 1; color: white; }
+.hero h1 { font-size:2.5rem; margin-bottom:.6rem; font-weight:600; }
+.hero p { font-size:1.2rem; opacity:.95; }
+
+/* Diferentes imágenes por página */
+.page-home .hero { background-image: url('../assets/images/header-home.jpg'); }
+.page-about .hero { background-image: url('../assets/images/header-about.jpg'); }
+.page-portfolio .hero { background-image: url('../assets/images/header-portfolio.jpg'); }
+.page-contact .hero { background-image: url('../assets/images/header-contact.jpg'); }
+
+/* ---------------- MAIN ---------------- */
+main { padding:2rem 0 4rem; }
+.intro { margin-bottom:1.5rem; text-align:center; }
+.intro h2 { color:#ff6b6b; margin-bottom:.5rem; }
+
+/* Highlights */
+.highlights { display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; }
+.highlights article {
+    flex:1 1 220px;
+    background:white;
+    padding:1rem;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition: transform .2s;
+}
+.highlights article:hover { transform:translateY(-5px); }
+.highlights h3 { color:#ff6b6b; margin-bottom:.5rem; }
+
+/* ---------------- PORTFOLIO ---------------- */
+.grid-projects {
+    display:grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:1.5rem;
+    margin-top:2rem;
+}
+.card {
+    background:white;
+    border-radius:12px;
+    padding:1.2rem;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition: transform .2s;
+}
+.card:hover { transform:scale(1.03); }
+.card h3 { color:#2b2d42; margin-bottom:.5rem; }
+
+/* ---------------- FORMULARIO ---------------- */
+.contact-form form { display:grid; gap:1rem; max-width:600px; margin:0 auto; }
+label { display:block; font-size:.95rem; }
+input, textarea {
+    width:100%; padding:.7rem;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font:inherit;
+}
+button {
+    padding:.7rem 1rem;
+    border:0;
+    background:#ff6b6b; /* coral */
+    color:white;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+    transition: background .2s;
+}
+button:hover { background:#d94b4b; }
+
+/* ---------------- FOOTER ---------------- */
+.site-footer {
+    background:#2b2d42; /* gris oscuro */
+    color:white;
+    padding:1.5rem 0;
+    text-align:center;
+    font-size:.95rem;
+}
+.site-footer a { color:#ff6b6b; text-decoration:none; font-weight:600; }
+.site-footer a:hover { text-decoration:underline; }
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width:700px){
+    .nav-list { display:none; }
+    .hero { padding:3.5rem 1rem; }
+}
+/* ----------- ABOUT PAGE ----------- */
+.about-section {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.about-photo img {
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.about-info {
+  flex: 1;
+}
+
+.about-info h2 {
+  color: #ff6b6b; /* coral */
+  margin-bottom: .5rem;
+}
+
+.about-info h3 {
+  margin-top: 1.5rem;
+  margin-bottom: .5rem;
+  color: #2b2d42; /* gris oscuro */
+}
